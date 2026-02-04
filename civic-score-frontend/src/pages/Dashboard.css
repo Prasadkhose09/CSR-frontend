@@ -1,0 +1,40 @@
+.dashboard-container {
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.dashboard-title {
+  color: var(--ashoka-blue);
+  margin-bottom: 0.3rem;
+}
+
+.dashboard-subtitle {
+  color: #555;
+  margin-bottom: 2.5rem;
+}
+
+.score-card {
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  border-top: 6px solid var(--india-green);
+}
+
+.score-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.score-value {
+  font-size: 3rem;
+  margin: 1rem 0;
+  color: var(--ashoka-blue);
+}
+
+.score-hint {
+  font-size: 0.85rem;
+  color: #777;
+}

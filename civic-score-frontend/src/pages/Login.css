@@ -1,0 +1,78 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    to bottom,
+    #f8f9fa 0%,
+    #ffffff 100%
+  );
+}
+
+.login-card {
+  width: 360px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  border-top: 6px solid var(--saffron);
+}
+
+.app-title {
+  color: var(--ashoka-blue);
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.login-form label {
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.login-form input {
+  padding: 0.6rem;
+  margin-bottom: 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: var(--ashoka-blue);
+}
+
+.login-form button {
+  padding: 0.7rem;
+  border-radius: 8px;
+  background-color: var(--ashoka-blue);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: var(--india-green);
+}
+
+.footer-text {
+  margin-top: 1.8rem;
+  font-size: 0.75rem;
+  color: #777;
+}
